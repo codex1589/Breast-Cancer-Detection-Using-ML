@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breast Cancer Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="topbar">
+    <div class="logo">
+        🎗️ Breast Cancer Detection System
+    </div>
+
+    <div class="badge">
+        AI-Powered • Secure • Reliable
+    </div>
+</div>
+
+<div class="main-container">
+
+    <div class="left-panel">
+
+        <div class="card">
+            <h3>🎗️ Early Detection</h3>
+            <p>Early diagnosis improves treatment outcomes.</p>
+        </div>
+
+        <div class="card">
+            <h3>🛡️ Better Survival Rate</h3>
+            <p>AI-assisted prediction helps identify risks early.</p>
+        </div>
+
+        <div class="card">
+            <h3>❤️ Peace of Mind</h3>
+            <p>Get instant machine learning predictions.</p>
+        </div>
+
+    </div>
+
+    <div class="center-panel">
+
+        <div class="header">
+            <h1>Breast Cancer Detection System</h1>
+            <p>AI-Powered Early Detection Using Machine Learning</p>
+        </div>
+
+        <form action="/predict" method="POST">
+
+            <div class="form-group">
+                <label>Mean Radius</label>
+                <input type="number" step="any" name="mean_radius" required>
+            </div>
+
+            <div class="form-group">
+                <label>Mean Texture</label>
+                <input type="number" step="any" name="mean_texture" required>
+            </div>
+
+            <div class="form-group">
+                <label>Mean Perimeter</label>
+                <input type="number" step="any" name="mean_perimeter" required>
+            </div>
+
+            <div class="form-group">
+                <label>Mean Area</label>
+                <input type="number" step="any" name="mean_area" required>
+            </div>
+
+            <div class="form-group">
+                <label>Mean Smoothness</label>
+                <input type="number" step="any" name="mean_smoothness" required>
+            </div>
+
+            <div class="info-box">
+                🩺 Patient Diagnostic Information
+                <p>
+                    Enter the medical measurements to predict whether
+                    the tumor is benign or malignant.
+                </p>
+            </div>
+
+            <button type="submit">
+                Predict Cancer
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="right-panel">
+
+        <div class="ribbon">
+            🎗️
+        </div>
+
+        <div class="side-card green">
+            <h3>100% Secure</h3>
+            <p>Your data is confidential.</p>
+        </div>
+
+        <div class="side-card blue">
+            <h3>AI Powered</h3>
+            <p>Advanced ML algorithm.</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

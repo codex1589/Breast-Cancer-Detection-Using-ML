@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="topbar">
+    <div class="logo">
+        🎗️ Breast Cancer Detection System
+    </div>
+
+    <div class="badge">
+        Prediction Completed
+    </div>
+</div>
+
+<div class="result-container">
+
+    <div class="result-card">
+
+        {% if "Benign" in result %}
+
+        <div class="result-icon success">
+            ✅
+        </div>
+
+        <h1 class="success-text">
+            {{ result }}
+        </h1>
+
+        {% else %}
+
+        <div class="result-icon danger">
+            ⚠️
+        </div>
+
+        <h1 class="danger-text">
+            {{ result }}
+        </h1>
+
+        {% endif %}
+
+        <p class="result-message">
+            Machine Learning analysis completed successfully.
+        </p>
+
+        <div class="confidence-box">
+            <h3>Prediction Confidence</h3>
+            <div class="confidence-value">
+                {{ confidence }}%
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h3>Diagnostic Summary</h3>
+            <p>
+                This prediction is generated using a trained Machine Learning
+                model based on the provided patient diagnostic values.
+            </p>
+        </div>
+
+        <a href="/" class="predict-again">
+            🔄 Predict Another Case
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
